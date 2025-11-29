@@ -129,13 +129,5 @@ docker run -e DEEPSEEK_API_KEY="..." -p 8000:8000 aiastrologer
 
 <hr>
 
-<h2>Next Steps</h2>
-
-<ul>
-  <li>examples/ folder with sample requests</li>
-  <li>docker-compose.yml</li>
-  <li>CI / GitHub Actions</li>
-  <li>MIT License</li>
-</ul>
 
 <p>Built with focus, speed and old-school dedication. ❤️</p>
